@@ -72,6 +72,7 @@ signs:                          # cosign keyless (needs CI OIDC: permissions id-
     args: ["sign-blob", "--yes", "--output-signature=${signature}", "--output-certificate=${certificate}", "${artifact}"]
 
 changelog:
+  use: github
   groups:
     - { title: Features, regexp: '^.*?feat(\(.+\))??!?:.+$', order: 0 }
     - { title: Fixes, regexp: '^.*?fix(\(.+\))??!?:.+$', order: 1 }
